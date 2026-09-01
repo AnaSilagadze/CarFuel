@@ -1,0 +1,14 @@
+d:\CarFuel\bin\Debug\net10.0\CarFuel.exe
+D:\CarFuel\bin\Debug\net10.0\CarFuel.deps.json
+D:\CarFuel\bin\Debug\net10.0\CarFuel.runtimeconfig.json
+d:\CarFuel\bin\Debug\net10.0\CarFuel.dll
+d:\CarFuel\bin\Debug\net10.0\CarFuel.pdb
+d:\CarFuel\obj\Debug\net10.0\CarFuel.GeneratedMSBuildEditorConfig.editorconfig
+d:\CarFuel\obj\Debug\net10.0\CarFuel.AssemblyInfoInputs.cache
+d:\CarFuel\obj\Debug\net10.0\CarFuel.AssemblyInfo.cs
+d:\CarFuel\obj\Debug\net10.0\CarFuel.csproj.CoreCompileInputs.cache
+d:\CarFuel\obj\Debug\net10.0\CarFuel.dll
+d:\CarFuel\obj\Debug\net10.0\refint\CarFuel.dll
+d:\CarFuel\obj\Debug\net10.0\CarFuel.pdb
+D:\CarFuel\obj\Debug\net10.0\CarFuel.genruntimeconfig.cache
+D:\CarFuel\obj\Debug\net10.0\ref\CarFuel.dll
