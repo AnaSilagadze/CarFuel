@@ -1,7 +1,7 @@
 using System;
 using System.Globalization;
 
-namespace Car
+namespace CarFuel
 {
     public class ConsoleInputReader
     {

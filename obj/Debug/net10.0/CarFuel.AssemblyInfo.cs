@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CarFuel")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c80d0919af26de8c671b17b5f83fcdcc8944b772")]
 [assembly: System.Reflection.AssemblyProductAttribute("CarFuel")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CarFuel")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
